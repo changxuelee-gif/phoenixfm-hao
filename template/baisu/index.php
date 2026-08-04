@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="zh-CN">
 
 <head>
 	<meta charset="utf-8" />
@@ -8,11 +8,41 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
 	<meta name="applicable-device" content="pc,mobile">
-	<meta name="author" content="BaiSu" />
-	<title><?php echo $conf['title'] ?></title>
-	<meta name="keywords" content="<?php echo $conf['keywords'] ?>" />
-	<meta name="description" content="<?php echo $conf['description'] ?>" />
+	<meta name="author" content="凤栖导航" />
+	<?php
+	// SEO: 动态生成首页标题，包含核心关键词
+	$seo_title = isset($conf['title']) ? $conf['title'] : '凤栖导航';
+	if (strpos($seo_title, '导航') === false) {
+		$seo_title .= ' - 网址导航|AI工具导航|实用网站大全';
+	}
+	?>
+	<title><?php echo $seo_title ?></title>
+	<meta name="keywords" content="<?php echo isset($conf['keywords']) ? $conf['keywords'] : '网址导航,AI工具导航,实用工具导航,免费网站大全,凤栖导航' ?>" />
+	<meta name="description" content="<?php echo isset($conf['description']) ? $conf['description'] : '凤栖导航致力于打造一个简洁、纯净、无广告的上网导航入口，精心挑选并沉淀最具价值的互联网链接，涵盖AI工具、实用工具、开发技术、设计视觉、学习教育等分类，提供极简而不简单的导航体验。' ?>" />
+	<link rel="canonical" href="<?php echo (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/' ?>" />
 	<link rel="icon" href="<?php echo $conf['logo'] ?>" type="image/x-icon">
+	<!-- Open Graph / 社交分享 -->
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="<?php echo $seo_title ?>" />
+	<meta property="og:description" content="<?php echo isset($conf['description']) ? $conf['description'] : '凤栖导航 - 简洁纯净无广告的上网导航入口' ?>" />
+	<meta property="og:url" content="<?php echo (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/' ?>" />
+	<meta property="og:site_name" content="凤栖导航" />
+	<meta property="og:image" content="<?php echo isset($conf['logo']) ? $conf['logo'] : '' ?>" />
+	<!-- 结构化数据 JSON-LD -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "WebSite",
+		"name": "凤栖导航",
+		"url": "<?php echo (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/' ?>",
+		"description": "<?php echo isset($conf['description']) ? addslashes($conf['description']) : '凤栖导航 - 简洁纯净无广告的上网导航入口' ?>",
+		"potentialAction": {
+			"@type": "SearchAction",
+			"target": "<?php echo (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/?s={search_term_string}' ?>",
+			"query-input": "required name=search_term_string"
+		}
+	}
+	</script>
 	<link rel="stylesheet" type="text/css" href="<?php echo $templatepath; ?>/css/style.css?v=20260803" />
 	<meta name="lsvn" content="<?php echo base64_encode($conf['version']) ?>">
 	<style>

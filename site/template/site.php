@@ -11,15 +11,50 @@
 
 ?>
 <!DOCTYPE html>
-<html lang="zh" id="content">
+<html lang="zh-CN" id="content">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title> <?php echo $url_name  ?> - <?php echo $conf['title']; ?> - <?php echo $group_name ?></title>
-    <meta name="keywords" content="<?php echo $conf['keywords'] ?>" />
-    <meta name="description" content="<?php echo $conf['description'] ?>" />
+    <?php
+    // SEO: 详情页独立标题 - 网站名 + 分类 + 导航站名
+    $detail_title = $url_name . ' - ' . $group_name . ' | ' . (isset($conf['title']) ? $conf['title'] : '凤栖导航');
+    // SEO: 详情页独立关键词
+    $detail_keywords = $url_name . ',' . $group_name . ',网址导航,' . (isset($url_keywords) && $url_keywords != '无' ? $url_keywords : '');
+    // SEO: 详情页独立描述
+    $detail_desc = !empty($url_description) ? $url_description : $url_name . '官方网站入口，' . $group_name . '导航收录。';
+    if (mb_strlen($detail_desc) > 160) {
+        $detail_desc = mb_substr($detail_desc, 0, 160) . '...';
+    }
+    // 当前页面URL
+    $current_url = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/site-' . $url_id . '.html';
+    ?>
+    <title><?php echo $detail_title ?></title>
+    <meta name="keywords" content="<?php echo htmlspecialchars($detail_keywords, ENT_QUOTES, 'UTF-8') ?>" />
+    <meta name="description" content="<?php echo htmlspecialchars($detail_desc, ENT_QUOTES, 'UTF-8') ?>" />
+    <link rel="canonical" href="<?php echo $current_url ?>" />
     <link rel="shortcut icon" href="<?php echo $conf['logo'] ?>">
+    <!-- Open Graph / 社交分享 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="<?php echo htmlspecialchars($detail_title, ENT_QUOTES, 'UTF-8') ?>" />
+    <meta property="og:description" content="<?php echo htmlspecialchars($detail_desc, ENT_QUOTES, 'UTF-8') ?>" />
+    <meta property="og:url" content="<?php echo $current_url ?>" />
+    <meta property="og:site_name" content="<?php echo isset($conf['title']) ? $conf['title'] : '凤栖导航' ?>" />
+    <!-- 结构化数据 JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "<?php echo addslashes($url_name) ?>",
+        "description": "<?php echo addslashes($detail_desc) ?>",
+        "url": "<?php echo $current_url ?>",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "<?php echo isset($conf['title']) ? addslashes($conf['title']) : '凤栖导航' ?>",
+            "url": "<?php echo (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http') . '://' . (isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'hao.phoenixfm.cn') . '/' ?>"
+        }
+    }
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-touch-fullscreen" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -54,7 +89,9 @@
                 </a>
             </div>
             <div class="title-nav">
-                <h1><?php echo explode("-", $conf['title'])[0]; ?></h1>
+                <a href="/" title="<?php echo isset($conf['title']) ? $conf['title'] : '凤栖导航' ?>" style="text-decoration:none;color:inherit;">
+                    <h2 style="margin:0;font-size:inherit;"><?php echo explode("-", $conf['title'])[0]; ?></h2>
+                </a>
             </div>
             <div class="right-content">
                 <div class="dropdown">
@@ -109,7 +146,7 @@ echo '<i class="fa fa-angle-right pathi"></i> <span class="path_tag">'  . $url_n
                             <div class="site-right-title">
 
 
-                                <h2 class="web_name"><?php echo  $url_name; ?></h2>
+                                <h1 class="web_name"><?php echo  $url_name; ?></h1>
                                 <p class='url_description'><?php echo  $url_description  ?></p>
 
 
