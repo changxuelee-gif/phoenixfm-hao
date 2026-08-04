@@ -1,0 +1,42 @@
+# 数据库配置（含敏感信息）
+config.php
+
+# 缓存文件
+cache/
+admin/cache.php
+
+# 日志文件
+include/log.txt
+admin/log.txt
+include/webscan.log
+
+# 安装锁
+install/install.lock
+
+# 上传文件
+files/*
+
+# 二维码
+include/qrcode.png
+
+# 服务器配置
+.htaccess
+nginx.htaccess
+
+# 站点验证文件（域名相关）
+baidu_verify_codeva-*.html
+sogousiteverification.txt
+shenma-site-verification.txt
+*.txt
+
+# IDE
+.trae/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db

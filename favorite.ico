@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html xmlns:wb="http://open.weibo.com/wb">
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-touch-fullscreen" content="yes"/>
+    <meta name="sogou_site_verification" content="OxhrMu4IEl" />
+    <meta name="format-detection" content="email=no" />
+    <meta name="wap-font-scale"  content="no" />
+    <meta name="viewport" content="user-scalable=no, width=device-width" />
+    <meta content="telephone=no" name="format-detection" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>群推网，帮老师阅卷修改错别字，在线小游戏</title>
+    <meta name="keywords" content="小游戏,在线小游戏,老师" />
+    <meta name="description" content="帮老师阅卷修改错别字" />
+    <meta name="generator" content="Powered by 群推网" />
+    <meta name="author" content="不死鸟空间-群推网-提升品牌影响力" />
+    <meta property="bytedance:published_time" content="2025-02-10T10:05:17+01:00" />
+    <meta property="bytedance:lrDate_time" content="2025-02-10T10:05:17+01:00" />
+    <meta property="bytedance:updated_time" content="2025-02-10T10:05:17+01:00" />
+    <link rel="shortcut icon" type="image/ico" href="/i/img/favicon.ico" />
+    <link href="/i/axui/css/ax.css" rel="stylesheet" type="text/css" >
+    <link href="/i/axui/css/ax-response.css" rel="stylesheet" type="text/css" >
+    
+    <link href="/i/axui/plugins/axTree/ax-tree.css" rel="stylesheet" type="text/css">
+    <link href="/i/jqueryshadow/css/jquery.shadow.css" rel="stylesheet" type="text/css" >
+    
+    <style>
+        .gold-gradient-text {
+            /* 设置文字渐变背景 */
+            background: -webkit-linear-gradient(45deg, gold, gold), 
+                        -webkit-linear-gradient(135deg, gold, gold);
+            background: linear-gradient(45deg, gold, gold), 
+                        linear-gradient(135deg, gold, gold);
+            
+            /* 使文字透明，并且背景色将显示出来 */
+            -webkit-background-clip: text;
+            background-clip: text;
+            
+            /* 为了兼容不支持背景剪切的浏览器 */
+            color: transparent;
+        }
+    </style>
+    <style>
+      .box {
+	width: 294px;
+	height: 524px;
+	margin: 20px auto;
+	position: relative;
+	text-align: center;
+}
+.box ul {
+	width: 294px;
+	height: 524px;
+}
+.box_rotate {
+	animation: rock 0.5s 1;
+	-moz-animation: rock 0.5s 1;
+	-ms-animation: rock 0.5s 1;
+	-o-animation: rock 0.5s 1;
+	-webkit-animation: rock 0.5s 1;
+}
+@-moz-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-ms-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-o-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-webkit-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+.box_rotate2 {
+	animation: rock 0.5s 1;
+	-moz-animation: rock 0.5s 1;
+	-ms-animation: rock 0.5s 1;
+	-o-animation: rock 0.5s 1;
+	-webkit-animation: rock 0.5s 1;
+}
+@-moz-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-ms-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-o-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+@-webkit-keyframes rock {
+0% {
+transform:rotate(0deg);
+}
+100% {
+transform:rotate(360deg);
+}
+}
+.box ul li {
+	width: 180px;
+	height: 320px;
+	float: left;
+	position: absolute;
+	top: 0;
+	left: 0;
+	cursor: pointer;
+}
+.box ul li div {
+	height: 320px;
+	width: 180px;
+	border-radius: 0 100px 0 100px;
+}
+.box ul li:nth-child(2) {
+	width: 110px;
+	height: 200px;
+	background: #036cd5;
+	border: 1px solid #036cd5;
+	box-shadow: 0 0 10px #036cd5;
+	border-radius: 60px 0 60px 0;
+	left: 182px;
+	top: 120px;
+}
+.box ul li:nth-child(3) {
+	width: 110px;
+	height: 200px;
+	background: #036cd5;
+	border: 1px solid #036cd5;
+	box-shadow: 0 0 10px #036cd5;
+	border-radius: 60px 0 60px 0;
+	top: 321px;
+	left: 71px;
+}
+.box ul li:nth-child(4) {
+	width: 80px;
+	height: 162px;
+	background: #ff824f;
+	border: 1px solid #ff824f;
+	box-shadow: 0 0 10px #ff824f;
+	border-radius: 0 50px 0 50px;
+	top: 321px;
+	left: 181px;
+}
+.box_time p {
+	font-size: 12px;
+	color: #FFF;
+	position: absolute;
+	left: 10px;
+}
+.box_ti i {
+	font-size: 16px;
+	display: block;
+	color: #FFF;
+	font-style: normal;
+	position: absolute;
+	top: 20px;
+	left: 10px;
+}
+.box_ti i::before {
+	content: "";
+	display: inline-block;
+	height: 22px;
+	width: 22px;
+	background: url(/i/images/ci.png) no-repeat;
+	vertical-align: middle;
+}
+.box_time p:nth-child(2) {
+	font-size: 90px;
+	font-weight: bold;
+	top: 35px;
+}
+.box_time p:nth-child(3) {
+	font-size: 24px;
+	left: 120px;
+	top: 55px;
+}
+.box_time p:nth-child(4) {
+	left: 120px;
+	top: 85px;
+}
+.box_time p:nth-child(5) {
+	left: 120px;
+	top: 100px;
+}
+.box_time p:nth-child(6) {
+	top: 132px;
+}
+.box_time p:nth-child(7) {
+	top: 150px;
+	font-size: 16px;
+	font-weight: bold
+}
+.box_time p:nth-child(8) {
+	top: 175px;
+	font-size: 16px;
+	font-weight: bold
+}
+.box_time p:last-child {
+	top: 280px;
+	left: 110px;
+}
+.box ul li h3 {
+	color: #FFF;
+	font-size: 14px;
+	margin-top: 5px;
+}
+.box ul li span {
+	display: inline-block;
+	height: 60px;
+	width: 60px;
+	background: url(/i/images/icon60_01.png) no-repeat;
+	margin-top: 50px;
+}
+.box ul li:last-child span {
+	background: url(/i/images/icon60_02.png) no-repeat;
+}
+.box_time {
+	background: url(/i/images/cloudy_2.gif) no-repeat;
+	border: 1px solid #34a9ff;
+	box-shadow: 0 0 10px #34a9ff;
+}
+.box_time2 {
+	background: url(/i/images/moisture.gif) no-repeat;
+	text-align: right;
+	border: 1px solid #5982c7;
+	box-shadow: 0 0 10px #5982c7;
+	display: none;
+}
+.box_time2 h4 {
+	font-size: 46px;
+	color: #c9e1fe;
+	font-weight: bold;
+	position: absolute;
+	top: 102px;
+	left: 65px;
+}
+.box_time2 em {
+	font-size: 14px;
+	color: #c9e1fe;
+	position: absolute;
+	top: 0px;
+	left: 50px;
+}
+.box_time2 strong {
+	color: #c9e1fe;
+	font-size: 14px;
+	position: absolute;
+	bottom: 40px;
+	right: 0;
+}
+.box_time2 strong.strong1 {
+	position: absolute;
+	bottom: 60px;
+	right: 0;
+}
+.box_time3 {
+	background: url(/i/images/quality.gif) no-repeat;
+	border: 1px solid #ffa36c;
+	box-shadow: 0 0 10px #ffa36c;
+	display: none
+}
+.box_time3 h4 {
+	color: #fff;
+	font-size: 72px;
+	font-weight: bold;
+	position: absolute;
+	top: 140px;
+	left: 60px
+}
+.box ul li.active_0 {
+	background: #036cd5;
+	border: 1px solid #036cd5;
+	box-shadow: 0 0 10px #036cd5;
+}
+.box ul li.active_0 span.active_span_0 {
+	display: inline-block;
+	height: 60px;
+	width: 60px;
+	background: url(/i/images/icon60_01.png) no-repeat;
+	margin-top: 50px;
+}
+.box ul li.active_first_0 {
+	background: #ff824f;
+	border: 1px solid #ff824f;
+	box-shadow: 0 0 10px #ff824f;
+}
+.box ul li.active_first_0 span.active_first_span {
+	background: url(/i/images/icon60_02.png) no-repeat;
+}
+.box ul li.active_1 {
+	background: #ff824f;
+	border: 1px solid #ff824f;
+	box-shadow: 0 0 10px #ff824f;
+}
+.box ul li.active_1 span.active_1 {
+	background: url(/i/images/icon60_02.png) no-repeat;
+}
+.box ul li.last_1 {
+	background: #38c5ff;
+	border: 1px solid #38c5ff;
+	box-shadow: 0 0 10px #38c5ff;
+}
+.box ul li.last_1 span.last_span1 {
+	background: url(/i/images/icon60_03.png) no-repeat;
+}
+.box ul li.bj_gre {
+	background: #37b9ff;
+	border: 1px solid #37b9ff;
+	box-shadow: 0 0 10px #37b9ff;
+}
+.box ul li.bj_gre span.bj_gre_span {
+	background: url(/i/images/icon60_03.png) no-repeat
+}
+.box ul li.bj_gre_last {
+	background: #036cd5;
+	border: 1px solid #036cd5;
+	box-shadow: 0 0 10px #036cd5;
+}
+.box ul li.bj_gre_last span.bj_gre_last_s {
+	background: url(/i/images/icon60_01.png) no-repeat;
+}
+    </style>
+    <script>
+    (function(){
+    var el = document.createElement("script");
+    el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?8781194d3ec0a0d8cdd0389ea3a79629081f7e912c42546258cd3cf65fca981abc434964556b7d7129e9b750ed197d397efd7b0c6c715c1701396e1af40cec962b8d7c8c6655c9b00211740aa8a98e2e";
+    el.id = "ttzz";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(el, s);
+    })(window)
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5564608360329052"
+     crossorigin="anonymous"></script>
+     
+</head>
+<!--<body style="width: 120rem;margin: 0 auto;">-->
+<body>
+    
+    <!--头部-->
+    <header class="ax-header">
+        <div class="ax-row">
+            <a href="###" class="ax-open ax-iconfont ax-icon-menu"></a><a href="###" class="ax-open ax-iconfont ax-icon-cart"></a><span class="ax-open"></span>
+            <div class="ax-col"><a href="###" class="ax-logo"><img src="/i/img/logotop.jpg" /></a></div>
+            <div class="ax-nav">
+     
+                <div class="ax-item ax-grade"><a href="https://www.phoenixfm.cn/pc/main/index.html" class="ax-text"><span class="ax-iconfont ax-icon-home ax-color-primary"></span> 首页</a><span class="ax-line"></span></div>
+                
+                <div class="ax-item ax-grade">
+                    <a href="https://www.phoenixfm.cn/pc/main/articles.html" class="ax-text">
+                    <svg t="1737022952921" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="11031" width="16" height="16"><path d="M661.026133 420.232533H303.4624v51.080534h357.5808v-51.080534zM303.4624 777.796267h357.5808v-51.080534H303.4624v51.080534z m0-153.2416h459.741867v-51.080534H303.4624v51.080534z m612.983467-347.426134v-10.154666h-10.171734L712.1408 72.823467v-10.171734h-10.1888l-0.3072-0.3072-0.324267 0.3072H201.301333a102.126933 102.126933 0 0 0-102.161066 102.161067V879.957333a102.109867 102.109867 0 0 0 102.161066 102.144h612.983467a102.126933 102.126933 0 0 0 102.161067-102.144V280.968533l1.877333-1.8944-1.877333-1.9456zM712.1408 145.0496l121.924267 121.941333h-121.924267V145.0496z m153.207467 734.9248a51.0976 51.0976 0 0 1-51.063467 51.080533H201.301333a51.114667 51.114667 0 0 1-51.080533-51.080533V164.8128a51.0976 51.0976 0 0 1 51.080533-51.080533h459.741867v204.322133h204.322133v561.92z m0 0" fill="#1296db" p-id="11032"></path></svg>
+                    文章软文</a>
+                    <span class="ax-line"></span>
+                </div>
+                
+                <div class="ax-item ax-grade">
+                    <a href="https://www.phoenixfm.cn/pc/main/games.html" class="ax-text">
+                    <svg t="1737022797872" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="7418" width="16" height="16"><path d="M448 384 384 384l0 64L320 448 320 384 256 384 256 320l64 0L320 256l64 0 0 64 64 0L448 384zM599.872 543.872l279.616 286.4c15.488 23.744-6.464 42.56-16.192 53.504C771.584 970.496 648.192 1024 512 1024c-282.752 0-512-229.248-512-512 0-282.752 229.248-512 512-512 150.976 0 304 81.984 380.032 169.792l-0.512 0.512c3.776 1.472 25.408 37.696 3.264 60.48L599.872 543.872zM512 545.984l321.92-344.064C752.512 117.312 638.72 64 512 64 264.576 64 64 264.576 64 512s200.576 448 448 448c113.152 0 216.064-42.368 294.848-111.552L512 545.984zM920 634.688c53.056 0 96-43.008 96-96s-42.944-96-96-96-96 43.008-96 96S866.944 634.688 920 634.688z" fill="#1296db" p-id="7419"></path></svg>
+                    在线小游戏</a>
+                    <span class="ax-line"></span>
+                </div>
+                
+                <div class="ax-item ax-grade">
+                    <a href="https://www.phoenixfm.cn/pc/main/tools.html" class="ax-text">
+                    <svg t="1737328722144" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="10587" width="16" height="16"><path d="M520.549 624.208l47.745 48.45-30.655 31.885c0 0-22.395 24.53 6.78 55.805l240.204 248.354c0 0 22.985 21.465 48.335 3.065l120.25-121.42c0 0 21.22-29.43-7.08-56.415L707.998 588.648c0 0-25.94-26.37-54.82-3.68l-31.24 33.11-50.1-51.51L520.549 624.208 520.549 624.208zM487.539 481.331 229.952 217.032 229.952 135.47 77.875 41.647 2.62 117.685l91.76 152.085 80.75 0.608 254.052 260.012 58.357-49.06L487.539 481.331zM71.98 925.918c0 0 0-40.475 40.67-40.475 0 0 36.547 1.23 37.725 40.475 0 0-1.177 36.79-39.197 39.245l-33.892 34.955c0 0 49.515 47.835 105.512 0l459.176-512.036c0 0 50.105 34.947 125.555 34.337 0 0 92.155 3.68 164.455-61.732 0 0 141.08-115.082 68.775-295.164L836.493 330.679 697.378 187.594 861.643 24.07c0 0-104.525-63.777-245.994 28.617 0 0-73.095 53.142-95.105 148.807 0 0-33.002 113.65 40.875 215.857L45.062 858.058c0 0-32.222 32.7-16.505 80.94L71.98 925.918 71.98 925.918zM71.98 925.918c0 0 3.14 38.43 39.2 39.245l-33.892 34.955c0 0-44.572-39.81-48.725-61.12l43.42-13.08L71.98 925.918z" fill="#1296db" p-id="10588"></path></svg>
+                    常用工具</a>
+                    <span class="ax-line"></span>
+                </div>
+                
+                <div class="ax-item ax-grade"><a href="###" class="ax-text">
+                <svg t="1737023016085" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="13108" width="16" height="16"><path d="M489.714 388.365c0 56.246-45.635 101.881-101.881 101.881h-251.51c-56.245-0.531-101.881-46.166-101.881-101.881v-252.043c0-56.245 45.635-101.882 101.881-101.882h251.51c56.245 0 101.881 45.636 101.881 101.882v252.043zM431.342 136.323c0-23.881-19.099-42.983-42.978-42.983h-252.043c-23.879 0-42.982 19.103-42.982 42.983v252.042c0 23.881 19.103 42.978 42.982 42.978h251.51c23.879 0 42.982-19.098 42.982-42.978v-252.042h0.527zM151.711 269.506c-7.959 0-14.857-6.366-14.857-14.858v-26.53c0-40.858 27.057-76.407 64.731-76.407h91.802c7.954 0 14.855 6.367 14.855 14.858 0 7.956-6.368 14.858-14.855 14.858h-91.801c-22.816 0-35.018 25.468-35.018 47.222v26.533c0 7.959-6.371 14.325-14.858 14.325v0 0zM146.402 319.915c-3.713 0-7.428-1.589-10.611-4.241-2.652-2.658-4.246-6.901-4.246-10.619 0-3.714 1.595-7.429 4.246-10.612 5.302-5.301 15.389-5.301 20.691 0 2.658 2.658 4.247 6.37 4.247 10.612 0 3.715-1.589 7.43-4.247 10.085-2.653 3.184-6.366 4.773-10.080 4.773v0 0zM989.557 388.365c0 56.246-45.635 101.881-101.879 101.881h-252.045c-56.246 0-101.879-45.634-101.879-101.881v-252.043c0-56.245 45.633-101.882 101.879-101.882h252.044c56.244 0 101.879 45.636 101.879 101.882v252.043h0.001zM930.656 136.323c0-23.881-19.099-42.983-42.978-42.983h-252.045c-23.877 0-42.983 19.103-42.983 42.983v252.042c0 23.881 19.106 42.978 42.983 42.978h252.044c23.879 0 42.978-19.098 42.978-42.978v-252.042h0.001zM489.714 887.679c0 56.243-45.635 101.878-101.881 101.878h-251.51c-56.245 0-101.881-45.635-101.881-101.878v-252.045c0-56.246 45.635-101.881 101.881-101.881h251.51c56.245 0 101.881 45.634 101.881 101.881v252.045zM431.342 635.635c0-23.881-19.099-42.983-42.978-42.983h-252.043c-23.879 0-42.982 19.103-42.982 42.983v252.045c0 23.878 19.103 42.977 42.982 42.977h251.51c23.879 0 42.982-19.099 42.982-42.977v-252.045h0.527zM989.557 887.679c0 56.243-45.635 101.878-101.879 101.878h-252.045c-56.246 0-101.879-45.635-101.879-101.878v-252.045c0-56.246 45.633-101.881 101.879-101.881h252.044c56.244 0 101.879 45.634 101.879 101.881v252.045h0.001zM930.656 635.635c0-23.881-19.099-42.983-42.978-42.983h-252.045c-23.877 0-42.983 19.103-42.983 42.983v252.045c0 23.878 19.106 42.977 42.983 42.977h252.044c23.879 0 42.978-19.099 42.978-42.977v-252.045h0.001zM930.656 635.635z" fill="#1296db" p-id="13109"></path></svg>
+                媒体<i class="ax-iconfont ax-icon-down"></i></a><span class="ax-line"></span>
+                    <ul class="ax-grade-wrapper ax-align-center">
+                        <li><div ><a href="https://www.phoenixfm.cn/pc/main/list.html?ct=314">AI智能体</a></div></li>
+                        <li><div  ><a href="https://www.phoenixfm.cn/pc/main/list.html?ct=11">公众号</a></div></li>
+                        <li><div ><a href="https://www.phoenixfm.cn/pc/main/list.html?ct=243">小程序</a></div></li>
+                        <li><div ><a href="https://www.phoenixfm.cn/pc/main/list.html?ct=244">小游戏</a></div></li>
+                        <li><div ><a href="https://www.phoenixfm.cn/pc/main/listimages.html">美图壁纸</a></div></li>
+                    </ul>
+                </div>
+    
+                <!--<div class="ax-item ax-grade"><a href="###" class="ax-text"><span class="ax-iconfont ax-icon-nav ax-color-primary"></span> AI工具<i class="ax-iconfont ax-icon-down"></i></a><span class="ax-line"></span>-->
+                <!--    <ul class="ax-grade-wrapper ax-align-center">-->
+                <!--        <li><div><a href="###">百问百答</a></div></li>-->
+                <!--        <li><div><a href="###">AI出图</a></div></li>-->
+                <!--        <li><div><a href="###">AI视频</a></div></li>-->
+                <!--    </ul>-->
+                <!--</div>-->
+    
+                <div class="ax-item ax-grade"><a href="https://www.rainyun.com/NDM2NzY3_" target="_blank" class="ax-text">
+                <svg t="1737022866784" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="8590" width="16" height="16"><path d="M186.182 605.09h651.636V418.91H186.182v186.18z m0 46.546v162.91a23.273 23.273 0 0 0 23.273 23.272h605.09a23.273 23.273 0 0 0 23.273-23.273V651.636H186.182z m0-279.272h651.636v-162.91a23.273 23.273 0 0 0-23.273-23.272h-605.09a23.273 23.273 0 0 0-23.273 23.273v162.909z m651.636-232.728a46.545 46.545 0 0 1 46.546 46.546v651.636a46.545 46.545 0 0 1-46.546 46.546H186.182a46.545 46.545 0 0 1-46.546-46.546V186.182a46.545 46.545 0 0 1 46.546-46.546h651.636z m-558.545 162.91a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.545z m69.818 0a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.545z m69.818 0a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.545zM558.545 256h186.182a23.273 23.273 0 0 1 0 46.545H558.545a23.273 23.273 0 0 1 0-46.545zM279.273 535.273a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.546z m69.818 0a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.546z m69.818 0a23.273 23.273 0 1 1 0-46.546 23.273 23.273 0 0 1 0 46.546z m139.636-46.546h186.182a23.273 23.273 0 0 1 0 46.546H558.545a23.273 23.273 0 0 1 0-46.546zM279.273 768a23.273 23.273 0 1 1 0-46.545 23.273 23.273 0 0 1 0 46.545z m69.818 0a23.273 23.273 0 1 1 0-46.545 23.273 23.273 0 0 1 0 46.545z m69.818 0a23.273 23.273 0 1 1 0-46.545 23.273 23.273 0 0 1 0 46.545z m139.636-46.545h186.182a23.273 23.273 0 0 1 0 46.545H558.545a23.273 23.273 0 0 1 0-46.545z" fill="#21A3DD" p-id="8591"></path></svg>
+                服务器<span class="ax-badge ax-error">2折</span>
+                </a><span class="ax-line"></span></div>
+                
+                <div class="ax-item ax-grade"><a href="javascript:void(0);" class="ax-text" id="jsgs">
+                <svg t="1737022906166" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="9667" width="16" height="16"><path d="M908.387 99.097c-46.245 0-85.884 26.426-104.052 66.064h-584.67c-18.168-39.638-57.807-66.064-104.052-66.064C51.2 99.097 0 150.297 0 214.71v594.58c0 64.413 51.2 115.613 115.613 115.613 46.245 0 85.884-26.426 104.052-66.064h584.67c18.168 39.638 57.807 66.064 104.052 66.064 64.413 0 115.613-51.2 115.613-115.613V214.71c0-64.413-51.2-115.613-115.613-115.613z m0 759.742c-28.077 0-49.548-21.471-49.548-49.549V214.71c0-28.078 21.47-49.549 49.548-49.549s49.548 21.471 49.548 49.549v594.58c0 28.078-21.47 49.549-49.548 49.549z m-792.774 0c-28.078 0-49.548-21.471-49.548-49.549V214.71c0-28.078 21.47-49.549 49.548-49.549s49.548 21.471 49.548 49.549v594.58c0 28.078-21.47 49.549-49.548 49.549z m115.613-66.065V231.226h561.548v561.548H231.226z" fill="#1296db" p-id="9668"></path><path d="M594.58 660.645c-18.167 0-33.032-14.864-33.032-33.032V396.387c0-18.168 14.865-33.032 33.033-33.032s33.032 14.864 33.032 33.032v231.226c0 18.168-14.865 33.032-33.032 33.032z m-165.16-99.097c-18.168 0-33.033-14.864-33.033-33.032V396.387c0-18.168 14.865-33.032 33.032-33.032s33.033 14.864 33.033 33.032v132.13c0 18.167-14.865 33.031-33.033 33.031z" fill="#1296db" p-id="9669"></path></svg>
+                简说古诗<span class="ax-badge ax-error">ad</span>
+                </a><span class="ax-line"></span></div>
+
+                <div class="ax-search">
+                    <form name="search">
+                        <input name="show" value="title" type="hidden">
+                        <input name="keyboard" id="keyboard" placeholder="AI搜索..." type="text"><a href="###" class="ax-iconfont ax-icon-search"></a>
+                    </form>
+                </div>
+     
+                <div class="ax-login">
+                    <a href="https://www.phoenixfm.cn/pc/main/helper.html" class="ax-btn" target="_blank"><span class="ax-iconfont ax-icon-question"></span> 帮助中心</a>
+
+                    <a href="https://www.phoenixfm.cn/pc/main/submit.html" class="ax-btn ax-color-primary"><span class="ax-iconfont ax-icon-plus-s ax-color-primary"></span> 免费收录</a>
+                    <a href="https://www.phoenixfm.cn/pc/main/BuyScore.html" class="ax-btn"><span class="ax-iconfont ax-icon-badge-vip ax-color-warning" style="font-size: 2.8rem;"></span> 积分</a>
+                                            <a target="_parent" href="https://www.phoenixfm.cn/pc/main/login.html"><span class="ax-iconfont ax-icon-login ax-color-primary"></span> 登录</a>
+                                                            <a href="https://www.phoenixfm.cn/pc/main/SiteMessages.html" class="ax-btn ax-icon">
+                        <span style="font-size: 2.0rem;" class="ax-iconfont ax-icon-bell"></span>
+                                            </a>
+                </div>
+                     
+            </div>
+            <!--<a href="###" class="ax-open ax-iconfont ax-icon-bell-f">-->
+            <!--    <span class="ax-badge">2</span>-->
+            <!--</a>-->
+            <!--<a href="https://www.phoenixfm.cn/pc/main/SiteMessages.html" class="ax-open ax-iconfont ax-icon-person">-->
+            <!--    <span class="ax-dot"></span>-->
+            <!--</a>-->
+            <!--<a href="###" class="ax-open ax-iconfont ax-icon-search"></a>-->
+        </div>
+    </header>
+    <div class="ax-space-header"></div>
+
+    <!--内容区-->
+    <div class="ax-row">
+        <div class="ax-col ax-col-1">
+            
+                        <style>
+                
+                .t_news{ height:19px;  padding-left:10px; margin:8px 0; overflow:hidden; position:relative;}
+                .t_news b{ line-height:19px; font-weight:bold; display:inline-block;}
+                .news_li,.swap{ line-height:19px;font-weight:bold; font-size:12px; display:inline-block; position:absolute; top:0; }
+                .news_li a,.swap a{ }
+                .swap{top:19px;}
+                .box_scroll{ height:35px;font-weight:bold; font-size:12px; background-color: var(--color-primary-bd); overflow:hidden;}
+                
+            </style>
+            <div class="box_scroll ax-margin">
+                <div class="t_news">
+            		<ul class="news_li">
+            		                		        <li><a href="#" >今天（02月10日）：距离2025国际气象节倒计时还有进行中</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025年元宵节倒计时还有2天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025年情人节倒计时还有4天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025国际母语日倒计时还有11天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025农历龙头节倒计时还有19天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025年全国爱耳日倒计时还有21天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025学雷锋纪念日倒计时还有23天</a></li>
+            		                		        <li><a href="#" >今天（02月10日）：距离2025年妇女节倒计时还有26天</a></li>
+            		                		</ul>
+            		<ul class="swap"></ul>
+            	</div>
+                
+            </div>
+            <div class="ax-break"></div>
+            
+            </script>
+                        
+            <!--天气-->
+                        <div class="ax-panel ax-margin ax-padding ax-bglit-info"  axPanel="arrow:{enable:false},lamp:'left'">
+                <div class="ax-panel-header">
+                    <div caption><i label>推荐在线小工具</i></div><span tools><a href="https://www.phoenixfm.cn/pc/main/tools.html" target="_blank">查看更多<i class="ax-iconfont ax-icon-right"></i></a></span>
+                </div>
+                <div class="ax-panel-body">
+                    <ul class="ax-grid ax-grid-2 ax-split-3 ax-statistics">
+                        <li>
+                            <a href="https://www.phoenixfm.cn/pc/main/randomxjj.html" target="_blank" class="ax-item"><span class="ax-text"><span class="ax-font-light ax-avatar ax-round ax-xxl"><img src="http://p1.renbenzhihui.com/upload/2025_04/3c82f3b45f69e77.png" alt="" /></span></span><span class="ax-title">随机小姐姐视频</span></a>
+                        </li>
+                        <li> 
+                            <a href="https://www.phoenixfm.cn/pc/main/answersbook.html" target="_blank" class="ax-item"><span class="ax-text"><span class="ax-font-light ax-avatar ax-round ax-xxl"><img src="http://p1.renbenzhihui.com/upload/2025_04/a10ebafedccbb28.png" alt="" /></span></span><span class="ax-title">答案之书</span></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+                        
+                <div class="ax-panel ax-margin ax-padding ax-bglit-info"  axPanel="arrow:{enable:false},lamp:'left'">
+                    <div class="ax-panel-header">
+                        <div caption><i label>今日金价</i></div><span tools><a href="https://www.phoenixfm.cn/pc/main/golddetails.html" target="_blank">查看更多<i class="ax-iconfont ax-icon-right"></i></a></span>
+                    </div>
+                    <div class="ax-panel-body">
+                        <ul class="ax-grid ax-grid-3 ax-split-3 ax-statistics">
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">679.17</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">黄金延期</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">679.30</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">迷你黄金延期</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">679.80</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">AU9999</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">688.00</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">沪金95</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">239.11</span><em>￥</em><span class="ax-badge ax-success">降</span>
+</span><span class="ax-title">沪铂95</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">679.88</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">沪金100G</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">470.00</span><em>￥</em><span class="ax-badge ax-error">升</span></span><span class="ax-title">延期单金</span></a>
+                                                            </li>
+                                                        <li>
+                                                                <a href="###" class="ax-item"><span class="ax-text"><span class="ax-font-light">639.00</span><em>￥</em><span class="ax-badge ax-success">降</span>
+</span><span class="ax-title">延期双金</span></a>
+                                                            </li>
+                                                    </ul>
+                    </div>
+                </div>
+            
+                        
+        </div>
+        <div class="ax-col ax-col-10">
+            <span class="ax-gutter"></span>
+
+<!--<iframe src="/i/games/fkqbg.html" frameborder="0" width="100%" height="800px"></iframe>-->
+<iframe src="https://www.phoenixfm.cn/pc/main/pagetem.html?id=7" frameborder="0" width="100%" height="800px"></iframe>
+
+
+<script src="/i/axui/js/ax.min.js" type="text/javascript" charset="utf-8"></script>
+<script src="/i/js/jquery.min.js" type="text/javascript" charset="utf-8"></script>        </div>
+        <div class="ax-col ax-col-1">
+                        <div class="ax-panel ax-margin" axPanel>
+                <div class="ax-panel-header">
+                    <div class="ax-headline">
+                        <div class="ax-body"><span class="ax-title">游戏教程</span></div>
+                    </div>
+
+                </div>
+                <div class="ax-panel-body ax-padding">
+                    <div class="ax-des">选择正确或者错误</div>
+                </div>
+            </div>
+
+                                </div>
+    </div>
+
+    
+
+    <!--底部-->
+    <div class="ax-break-xl"></div>
+
+    <div class="ax-footer" style="width: 120rem;margin: 0 auto;">
+        
+        <span class="ax-line"></span>
+        <!--全站底部广告-->
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5564608360329052"
+             crossorigin="anonymous"></script>
+        <!-- 详情页横幅 -->
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-5564608360329052"
+             data-ad-slot="1031829922"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        
+        <div class="ax-row ax-split">
+            <div class="ax-col ax-operate">
+                                <a href="https://n.mumingfang.com" target="_blank">霂明导航</a>
+                                <a href="//www.1110wang.com/ " target="_blank">1110搜索</a>
+                                <a href="http://www.dudiu.com" target="_blank">度铥秒收录</a>
+                                <a href="https://www.ahgghg.com" target="_blank">鸿菇导航网</a>
+                                <a href="https://gushi.phoenixfm.cn" target="_blank">简说古诗</a>
+                                <a href="https://www.historygen.com/" target="_blank">虚拟历史</a>
+                                <a href="https://hao.phoenixfm.cn" target="_blank">好导航</a>
+                                <a href="https://novel.phoenixfm.cn" target="_blank">群推小说</a>
+                                <a href="https://renren.phoenixfm.cn" target="_blank">心声集合</a>
+                                <a href="https://www.phoenixfm.cn/pc/main/addlink.html" class="ax-color-primary" target="_blank">
+                    <span class="ax-flag ax-right ax-ignore"><i>广告位</i></span>
+                    添加文字友情链接
+                </a>
+            </div>
+        </div>
+
+        <span class="ax-line"></span>
+
+        <div class="ax-row ax-split">
+            <div class="ax-col ax-operate">
+                                <a href="https://www.historygen.com/" target="_blank"><img src="https://p4.renbenzhihui.com/uploads/20240902165457.png" /></a>
+                                <a href="https://gushi.phoenixfm.cn" target="_blank"><img src="https://p4.renbenzhihui.com/uploads/20240902165527.png" /></a>
+                                <a href="https://www.phoenixfm.cn/pc/main/addlink.html" class="ax-color-primary" target="_blank">
+                    <span class="ax-flag ax-right ax-ignore"><i>广告位</i></span>
+                    添加图片友情链接
+                </a>
+            </div>
+        </div>
+        <span class="ax-gutter"></span>
+        <div class="ax-row ax-split">
+            <div class="ax-col ax-operate">
+                <!--<a href="###">在线反馈</a>-->
+                <!--<a href="###">常见问题</a>-->
+                <a href="https://www.phoenixfm.cn/pc/main/usernotice.html">用户须知</a>
+                <a href="https://www.phoenixfm.cn/pc/main/marketcooperation.html">联系我们</a>
+                <a href="https://www.phoenixfm.cn/pc/main/useragreement.html">用户协议</a>
+                <a href="https://www.phoenixfm.cn/pc/main/userprivacy.html">隐私保护</a>
+                <a href="https://www.phoenixfm.cn/pc/main/copyrightnotice.html">版权声明</a>
+                <a href="https://www.phoenixfm.cn/pc/main/sitemap.html">网站地图</a>
+                <a href="https://www.phoenixfm.cn/pc/main/feedback.html">稿件投诉</a>
+                <a href="https://www.phoenixfm.cn/pc/main/feedback.html">版权建议</a>
+            </div>
+            <div class="ax-col ax-copyright">© 2013-2024 指动学堂 <a href="###">群推网</a>版权所有　备案号:京ICP备16009769号</div>
+            <div class="ax-operate">
+                <a href="###" class="ax-btn ax-line ax-color-primary ax-icon ax-round " id="openQQ"><i class="ax-iconfont ax-icon-qq-f"></i></a>
+                <div style="display: none;" id="wxqrcode"><img src="/i/img/56123c4d1598debsize6_w260_h260.png" /></div>
+                <a href="###" id="kfwx" class="ax-btn ax-line ax-color-success ax-icon ax-round" ><i class="ax-iconfont ax-icon-wechat-f"></i></a>
+            </div>
+        </div>
+        
+        <span class="ax-gutter"></span>
+        <div class="ax-row ax-split">
+            <div class="ax-col ax-operate">
+                
+                <span class="ax-buoy ax-reverse ax-lg"><i><s class="ax-iconfont ax-icon-star-f"></s>今日访问人数</i><i>28</i></span>
+                <span class="ax-buoy ax-primary ax-reverse  ax-lg"><i><s class="ax-iconfont ax-icon-star-f"></s>今日访问量</i><i>62</i></span>
+                <span class="ax-buoy ax-warning ax-reverse  ax-lg"><i class="ax-icon"><s class="ax-iconfont ax-icon-star-f"></s>昨日访问人数</i><i>25</i></span>
+                <span class="ax-buoy ax-success ax-reverse  ax-lg"><i class="ax-icon"><s class="ax-iconfont ax-icon-star-f"></s>昨日访问量</i><i>35</i></span>
+                <span class="ax-buoy ax-danger ax-reverse  ax-lg"><i class="ax-icon"><s class="ax-iconfont ax-icon-star-f"></s>本月访问量</i><i>564</i></span>
+                <span class="ax-buoy ax-primary ax-reverse  ax-lg"><i><s class="ax-iconfont ax-icon-star-f"></s>总访问量</i><i>181780</i></span>
+                
+            </div>
+        </div>
+        
+    </div>
+     
+    <div class="ax-break-xl"></div>
+    
+    
+    <script src="/i/jqueryshadow/js/jquery.shadow.js" type="text/javascript" charset="utf-8"></script>
+    <script>
+        
+
+        new axPopup('#jsgs',{
+            content: '<img src="//p1.renbenzhihui.com/upload/2024_44/802d1596b33b4d1.jpg">',
+            type:'picture',
+            footerShow:false,
+            size: 'md',
+            width: '290px',//内容宽度，当type是iframe的时候，有必要设置该参数，比如800px
+            height: '260px',//内容高度，当type是iframe的时候，有必要设置该参数，比如400px，但是不要超过600px否则会产生垂直滚动条
+            duration:300
+        });
+        
+        new axPopup('#kfwx',{
+            content: '<img src="/i/img/56123c4d1598debsize6_w260_h260.png" />',
+            in:'slideDown',
+            out:'slideUp',
+            type:'picture',
+            footerShow:false,
+            size: 'md',
+            width: '290px',//内容宽度，当type是iframe的时候，有必要设置该参数，比如800px
+            height: '260px',//内容高度，当type是iframe的时候，有必要设置该参数，比如400px，但是不要超过600px否则会产生垂直滚动条
+            duration:300
+        });
+        
+        $('#openQQ').click(function() {
+            // QQ 号码或群号
+            var qqNumber = '1121624294';
+            // 生成 QQ 临时会话的 URL
+            var qqUrl = 'https://wpa.qq.com/msgrd?v=3&uin=' + qqNumber + '&site=qq&menu=yes';
+            // 尝试使用 window.open 打开 QQ 对话框
+            try {
+                window.open(qqUrl, '_blank');
+            } catch (e) {
+                // 如果 window.open 被浏览器阻止，提供一个备用链接
+                window.location.href = 'https://wpa.qq.com/msgrd?v=3&uin=' + qqNumber + '&site=qq&menu=yes';
+            }
+        });
+        $(document).ready(function() {
+            // 当点击按钮时打开新网页
+            $('#keyboard').click(function(){
+                window.open('https://www.phoenixfm.cn/pc/main/search.html', '_blank');
+            })
+        });
+        
+    </script>
+    <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?f6d3fc87a24eb13099af62bc0c7d70a8";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
+    <script>
+        let location_url = "";
+        if (location_url!= "") {
+            setTimeout(() => {
+                location.href = location_url;
+            }, 1000); // 3000毫秒即3秒，表示延迟3秒后执行跳转操作
+        }
+        $(function(){
+            // $('.standard').shadow('perspective');
+            // $.get('https://www.phoenixfm.cn/api/tools/caihongpi.html',function(data){
+            //     $('.standard').html(data)
+            // })
+        	$(".box").click(function(){
+        		if($(this).hasClass("box_rotate")){
+        			$(this).removeClass("box_rotate").find("ul").addClass("box_rotate2")
+        		}else{
+        			$(this).addClass("box_rotate").find("ul").removeClass("box_rotate2");
+        		}
+        	})
+        	
+        	$(".box ul li.active_0,.bj_gre_last").live("click",function(){
+        		$(this).siblings().find(".box_ti").eq(1).slideDown().siblings().slideUp()
+        		.parent("li").siblings().eq(1).addClass("active_1").find("span").addClass("active_1").siblings("h3").html("PM2.5")
+        		.parent("li").siblings().eq(2).addClass("last_1").find("span").addClass("last_span1").siblings("h3").html("温度&天气")
+        		.parent("li").siblings().eq(2).removeClass("active_0 bj_gre").siblings().removeClass("active_first_0 bj_gre_last")
+        	})
+        	$(".box ul li.active_1,.active_first_0").live("click",function(){
+        		//alert(1)
+        		$(this).siblings().find(".box_ti").eq(2).slideDown().siblings().slideUp()
+        		.parent("li").siblings().eq(1).addClass("bj_gre").find("span").addClass("bj_gre_span").siblings("h3").html("温度&天气")
+        		.parent("li").siblings().eq(2).addClass("bj_gre_last").find("span").addClass("bj_gre_last_s").siblings("h3").html("空气湿度")
+        		.parent("li").siblings().eq(2).removeClass("active_1 active_0").siblings().removeClass("last_1 active_first_0")
+        	})
+        	$(".box ul li.bj_gre,.last_1").live("click",function(){
+        		$(this).siblings().find(".box_ti").eq(0).slideDown().siblings().slideUp()
+        		.parent("li").siblings().addClass("active_0").find("span").addClass("active_span_0").siblings("h3").html("空气湿度")
+        		.parent("li").siblings().eq(3).addClass("active_first_0").find("span").addClass("active_first_span").siblings("h3").html("PM2.5")
+        		.parent("li").siblings().eq(2).removeClass("bj_gre active_1").siblings().removeClass("bj_gre_last active_0 last_1");
+        	})
+        })
+    </script>
+    <script>
+                
+                function b(){	
+                	t = parseInt(x.css('top'));
+                	y.css('top','19px');	
+                	x.animate({top: t - 19 + 'px'},'slow');	//19为每个li的高度
+                	if(Math.abs(t) == h-19){ //19为每个li的高度
+                		y.animate({top:'0px'},'slow');
+                		z=x;
+                		x=y;
+                		y=z;
+                	}
+                	setTimeout(b,3000);//滚动间隔时间 现在是3秒
+                }
+                $(document).ready(function(){
+                	$('.swap').html($('.news_li').html());
+                	x = $('.news_li');
+                	y = $('.swap');
+                	h = $('.news_li li').length * 19; //19为每个li的高度
+                	setTimeout(b,3000);//滚动间隔时间 现在是3秒
+                	
+                })
+    </script>            
+    <script> var _mtj = _mtj || []; (function () { var mtj = document.createElement("script"); mtj.src = "https://node52.aizhantj.com:21233/tjjs/?k=6b8tl3fmeb1"; var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(mtj, s); })(); </script>
+<!-- End Piwik Code -->
+</body>
+</html>
