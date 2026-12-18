@@ -21,6 +21,8 @@
 	<script src="<?php echo $cdnpublic ?>/assets/js/jquery.min.js" type="application/javascript"></script>
 	<link href="<?php echo $cdnpublic ?>/assets/css/bootstrap.min.css" type="text/css" rel="stylesheet">
 	<link rel="stylesheet" href="<?php echo $templatepath; ?>/css/style.css?v=20240414" type="text/css">
+	<!-- 站点统计（自建 Umami）：website-id 对应 hao.phoenixfm.cn -->
+	<script async src="http://8.160.118.145:3000/script.js" data-website-id="10129894-1809-4656-b159-df1a4196acf6"></script>
 </head>
 
 <body>
